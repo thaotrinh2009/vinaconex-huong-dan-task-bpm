@@ -7,6 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TABS = [
     ('task', 'Task', 'task/index.html'),
     ('bpm', 'BPM · Quy trình phê duyệt', 'bpm/index.html'),
+    ('kyso', 'Ký số · Yêu cầu vật tư', 'kyso/index.html'),
     ('eoffice', 'E-office · Công văn đến, đi', 'eoffice/index.html'),
     ('booking', 'Booking · Đặt xe, phòng họp', 'booking/index.html'),
     ('meeting', 'Cuộc họp', 'meeting/index.html'),
